@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "cajeros",
+  "info": {
+    "singularName": "cajero",
+    "pluralName": "cajeros",
+    "displayName": "cajero",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "nombre": {
+      "type": "string",
+      "required": true
+    },
+    "apellido": {
+      "type": "string",
+      "required": true
+    },
+    "turno": {
+      "type": "string",
+      "required": true
+    },
+    "id_facturas": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::factura.factura",
+      "mappedBy": "id_cajero"
+    }
+  }
+}

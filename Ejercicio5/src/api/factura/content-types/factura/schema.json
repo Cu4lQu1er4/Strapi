@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "facturas",
+  "info": {
+    "singularName": "factura",
+    "pluralName": "facturas",
+    "displayName": "factura",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "fechaEmision": {
+      "type": "date",
+      "required": true
+    },
+    "total": {
+      "type": "decimal",
+      "required": true,
+      "default": 0
+    },
+    "id_cajero": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::cajero.cajero",
+      "inversedBy": "id_facturas"
+    },
+    "id_cliente": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::cliente.cliente",
+      "inversedBy": "id_facturas"
+    },
+    "id_vendedor": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::vendedor.vendedor",
+      "inversedBy": "id_facturas"
+    },
+    "detalle_facturas": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::detalle-factura.detalle-factura",
+      "mappedBy": "id_factura"
+    }
+  }
+}

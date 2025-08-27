@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "tiendas",
+  "info": {
+    "singularName": "tienda",
+    "pluralName": "tiendas",
+    "displayName": "tienda",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "nombre": {
+      "type": "string",
+      "required": true
+    },
+    "direccion": {
+      "type": "string",
+      "required": true
+    },
+    "telefono": {
+      "type": "biginteger",
+      "required": true
+    },
+    "correo": {
+      "type": "email",
+      "required": true
+    },
+    "id_vendedors": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::vendedor.vendedor",
+      "mappedBy": "id_tienda"
+    }
+  }
+}

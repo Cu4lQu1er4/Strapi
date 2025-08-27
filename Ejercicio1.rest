@@ -1,0 +1,173 @@
+POST http://localhost:1337/api/matriculas
+Authorization: bearer bfc9e429bb27b7a12f9ac21c977898e05c632b136fe6cbbd0369ea636f73c37957078f30a5805fbd3f48918b58251e77516ab3f9b4b5c3618f5776ac8a0a32b232250319bab15df8040d719b604cdbea8014b5b27164949e62b08d6f9a572dd2008a0984793c2f9ecd610283701e117a4f7459bac1dd0ecd4a7b31db0a7ae00a
+Content-Type: application/json
+
+# {
+#     "nombre_estudiante": "Daniel"
+# }
+
+
+{
+  "data": {
+    "fechaMatricula": "2025-06-22",
+    "id_estudiante": {
+        "nombre": "Maria"
+    },
+    "id_curso": {
+        "nombre": "Musica"
+    }
+  }
+}
+
+#Token
+#bfc9e429bb27b7a12f9ac21c977898e05c632b136fe6cbbd0369ea636f73c37957078f30a5805fbd3f48918b58251e77516ab3f9b4b5c3618f5776ac8a0a32b232250319bab15df8040d719b604cdbea8014b5b27164949e62b08d6f9a572dd2008a0984793c2f9ecd610283701e117a4f7459bac1dd0ecd4a7b31db0a7ae00a
+
+#ESTUDIANTES----------------------------------------------------------------------------------------------------------------------
+#{
+    #"data": {
+        #"nombre": "Daniel",
+        #"apellido": "Salamanca",
+        #"fechaNacimiento": "2006-03-19",
+        #"correo": "daniel@gmail.com",
+        #"telefono": 3109731769
+    #}
+#},
+#{
+    #"data": {
+        #"nombre": "Joel",
+        #"apellido": "Santiago",
+        #"fechaNacimiento": "2006-03-20",
+        #"correo": "joel@gmail.com",
+        #"telefono": 3109731769
+    #}
+#},
+#{
+    #"data": {
+        #"nombre": "Ana",
+        #"apellido": "Pineda",
+        #"fechaNacimiento": "2006-03-21",
+        #"correo": "ana@gmail.com",
+        #"telefono": 3109731769
+    #}
+#},
+#{
+    #"data": {
+        #"nombre": "Nicol",
+        #"apellido": "Chavez",
+        #"fechaNacimiento": "2006-03-22",
+        #"correo": "nicol@gmail.com",
+        #"telefono": 3109731769
+    #}
+#},
+#{
+    #"data": {
+        #"nombre": "Laura",
+        #"apellido": "Beltran",
+        #"fechaNacimiento": "2006-03-23",
+        #"correo": "laura@gmail.com",
+        #"telefono": 3109731769
+    #}
+#},
+#{
+    #"data": {
+        #"nombre": "Kevin",
+        #"apellido": "Juyo",
+        #"fechaNacimiento": "2006-03-24",
+        #"correo": "kevin@gmail.com",
+        #"telefono": 3109731769
+    #}
+#},
+#{
+    #"data": {
+        #"nombre": "Santiago",
+        #"apellido": "Caicedo",
+        #"fechaNacimiento": "2006-03-25",
+        #"correo": "santiago@gmail.com",
+        #"telefono": 3109731769
+    #}
+#},
+#{
+    #"data": {
+        #"nombre": "Etnah",
+        #"apellido": "Olson",
+        #"fechaNacimiento": "2006-03-26",
+        #"correo": "ethan@gmail.com",
+        #"telefono": 3109731769
+    #}
+#}
+
+
+#CURSOS-----------------------------------------------------------------------------------------------------------------------
+#{
+    #"data": {
+        #"nombre": "Pintura",
+        #"descripcion": "Curso para mejorar tus habilidades como pintor",
+        #"fechaInicio": "2025-03-01",
+        #"fechaFin": "2025-12-24",
+        #"creditos": 500
+    #}
+#},
+#{
+    #"data": {
+        #"nombre": "Musica",
+        #"descripcion": "Curso para mejorar tus habilidades como musico",
+        #"fechaInicio": "2025-03-01",
+        #"fechaFin": "2025-12-24",
+        #"creditos": 400
+    #}
+#}
+
+
+#MATRICULAS-----------------------------------------------------------------------------------------------------------------------
+#{
+    #"data": {
+        #"fechaMatricula": "2025-03-08"
+    #}
+#}
+
+
+#ID ESTUDIANTES
+#x9os6k6x96y37ixtzby15kke
+#e4ew1e30x1exkfo1kfh76ugy
+#noy958tksxa7mn8s13t1q2g1
+#y5ars88wyl644mjx7wylyohm
+#bxubp4z19fij29vgeu3nx1pa
+#btfgwcygwhptnaudc94a86uj
+#jp1nd4ooe3xkzmm5ljaccr4m
+#w036474sayfp5tgyd98udt9s
+
+
+#ID CURSOS
+#kxu26nshav0exnxhx8knccbf
+#llxld0ddw7xl154ixd3gzh3y
+
+
+#ID MATRICULAS
+#oz1kscujp5ps5xwc5oaj8zy5
+#m07nv82d083glc8mehsw11g0
+#ht6k06t87tl9qhtb9dt05mad
+#o4u26pekltmugqfsvxhbezwy
+#dkgvnchpl7lk4lxmmvcwg1wm
+#jiktb419exwvn8xw3hfy68ua
+#k3vk3u9q8uhvxrl4ze8wp0ru
+#vz9ogqmkz1ev3297izx4a7zw
+
+
+#RELACIONES-----------------------------------------------------------------------------------
+
+
+#{
+    #"data": {
+        #"id_estudiante" : {
+            #"connect" : ["w036474sayfp5tgyd98udt9s"]
+        #}
+    #}
+#}
+
+#{
+    #"data": {
+        #"id_curso" : {
+            #"connect" : ["llxld0ddw7xl154ixd3gzh3y"]
+        #}
+    #}
+#}

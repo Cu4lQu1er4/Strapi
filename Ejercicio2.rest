@@ -1,0 +1,86 @@
+GET http://localhost:1337/api/vendedors/Tiendas
+Authorization: bearer b99d7ae89971eed450ceef23570e56e4960c6bc429e010bb34d72e32163fbcbf6b3754d7f6629570d6b30784a04192ca3f84585f7ba77c8e48e1bc3129de71a4696617822a8602b41d95bbb6085914791dd1721da0680c919b6759ea3f76008c606afb42d6b2d9be63b9a9d6556ae3c7b3e5a4b8c04f0fbf38d8b797a34cea07
+Content-Type: application/json
+
+
+
+#Token
+#b99d7ae89971eed450ceef23570e56e4960c6bc429e010bb34d72e32163fbcbf6b3754d7f6629570d6b30784a04192ca3f84585f7ba77c8e48e1bc3129de71a4696617822a8602b41d95bbb6085914791dd1721da0680c919b6759ea3f76008c606afb42d6b2d9be63b9a9d6556ae3c7b3e5a4b8c04f0fbf38d8b797a34cea07
+
+#TIENDAS-------------------------------------------------------------------------------------------------
+#{
+    #"data": {
+        #"nombre": "Adidas",
+        #"direccion": "Cra 13#09-8",
+        #"telefono": 3108731769,
+        #"correo": "adidas@gmail.com"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Ramo",
+        #"direccion": "Cra 12#10",
+        #"telefono": 3108731769,
+        #"correo": "ramo@gmail.com"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Xiaomi",
+        #"direccion": "Cra 20 Sur",
+        #"telefono": 3108731769,
+        #"correo": "xiaomi@gmail.com"
+    #}
+#}
+
+
+#VENDEDORES------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Felipe",
+        #"apellido": "Rivera",
+        #"fechaContrato": "2025-03-01"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Juan",
+        #"apellido": "Ramirez",
+        #"fechaContrato": "2025-03-01"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Jimena",
+        #"apellido": "Sanchez",
+        #"fechaContrato": "2025-03-01"
+    #}
+#}
+
+
+#ID TIENDAS
+#z8vdn2hqu5utk68gcz15ryfh
+#fq7op5eu03xjl7sdyf3fz34x
+#us1rxkzfa57s77dzd21kt9vt
+
+
+#ID VENDEDORES
+#dzpqbm2ddkr7onv86rq12gqa
+#gg4haw6yr2gcxxe79xkjh8gh
+#o1l3xxaq8hdb8pjv1m1sknv9
+
+
+#RELACIONES---------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"id_tienda": {
+            #"connect": ["us1rxkzfa57s77dzd21kt9vt"]
+        #}
+    #}
+#}  

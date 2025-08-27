@@ -1,0 +1,32 @@
+{
+  "kind": "collectionType",
+  "collectionName": "vendedors",
+  "info": {
+    "singularName": "vendedor",
+    "pluralName": "vendedors",
+    "displayName": "vendedor"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "nombre": {
+      "type": "string",
+      "required": true
+    },
+    "apellido": {
+      "type": "string",
+      "required": true
+    },
+    "fechaContrato": {
+      "type": "date",
+      "required": true
+    },
+    "id_tienda": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::tienda.tienda",
+      "inversedBy": "id_vendedors"
+    }
+  }
+}

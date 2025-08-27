@@ -1,0 +1,189 @@
+POST http://localhost:1337/api/productos/CategoProdu
+Authorization: bearer 840b1d27ce100ec0ba62569c749dd4469f94398a69173e8c15cae79af8befc92fd8c2a96e7989684f7d84ea1fa1a61e0bb13b3de3068af09956e5cfd76f6c427e9cf85b9fc6ef3045f370b18740a21072c53ce9a1e93ca07775c218189ad32c945105821e416c3eb7477e671f79a04969036c0f5a83000795437f2ec47e84cdf
+Content-Type: application/json
+
+# {
+#     "nombre_proveedor" : "Alqueria"
+# }
+
+# {
+#     "nombre_categoria" : "Lacteos"
+# }
+
+{
+    "nombre_producto" : "Leche Asada"
+}
+
+# {
+#     "data": {
+#         "nombre": "Queso Costeño",
+#         "descripcion": "Leche Asada Fria",
+#         "precio": 3000.00,                      
+#         "cantidad": 15,
+#         "id_proveedor": {
+#             "nombre": "Colombina"
+#         },
+#         "id_categorias": {
+#             "nombre": "Lacteos"
+#         }
+#     }
+# }
+
+
+#Token
+#840b1d27ce100ec0ba62569c749dd4469f94398a69173e8c15cae79af8befc92fd8c2a96e7989684f7d84ea1fa1a61e0bb13b3de3068af09956e5cfd76f6c427e9cf85b9fc6ef3045f370b18740a21072c53ce9a1e93ca07775c218189ad32c945105821e416c3eb7477e671f79a04969036c0f5a83000795437f2ec47e84cdf
+
+
+#CATEGORIAS---------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Alimentos",
+        #"descripcion": "Multiples Alimentos"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Lacteos",
+        #"descripcion": "Bebidas Y Productos Lacteos"
+    #}
+#}
+
+
+#PRODUCTOS-------------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Leche",
+        #"descripcion": "Bolsa de Leche 2L",
+        #"precio": 4000.00,
+        #"cantidad": 10
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Avena",
+        #"descripcion": "Baso de Avena 500mL",
+        #"precio": 2500.00,
+        #"cantidad": 8
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Queso",
+        #"descripcion": "Queso Costeño",
+        #"precio": 2000.00,
+        #"cantidad": 12
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Kumis",
+        #"descripcion": "Bolsa de Kumis 2L",
+        #"precio": 3500.00,
+        #"cantidad": 17
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Galletas Festival",
+        #"descripcion": "Galletas Festival X6",
+        #"precio": 1500.00,
+        #"cantidad": 20
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Chocorramo",
+        #"descripcion": "Paquete de Chocorramo",
+        #"precio": 2500.00,
+        #"cantidad": 15
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Bocadillo",
+        #"descripcion": "Paquete de Bocadillo",
+        #"precio": 1000.00,
+        #"cantidad": 16
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Doritos",
+        #"descripcion": "Doritos Picantes",
+        #"precio": 3500.00,
+        #"cantidad": 23
+    #}
+#}
+
+
+#PROVEEDORES-----------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Alqueria",
+        #"direccion": "Cra 17#3",
+        #"telefono": 3108731769,
+        #"correo": "alqueria@gmail.com",
+        #"contacto": "Juan"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Colombina",
+        #"direccion": "Cra 30#2",
+        #"telefono": 3108731769,
+        #"correo": "colombina@gmail.com",
+        #"contacto": "Laura"
+    #}
+#}
+
+
+#ID CATEGORIAS
+#xb5u799x1648hxfv7q7rl04o
+#oeuwgpgqjb3qi8nrveehcjtm
+
+
+#ID PRODUCTOS
+#jb5p6q0jt1vpud6xajo3bdj4
+#u48hr01i1a17jdacu33vnskg
+#laut35l14zhix1ml2hx7dugf
+#w69rue425buz9m1oi9gb9bf6
+#t5tag8xu0q6gunakffy6clzq
+#o3a215kdtmsl81eiwoxp9jhw
+#poe4wtbwuhkrrtua2ovjiwdo
+#lb57nzwys13no818oz3rc1qo
+
+
+#ID PROVEEDORES
+#tn6jw58y5xu96i970yomy1hx
+#kj7xmcu8bgf666yllqi6vnvz
+
+
+#RELACIONES---------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"id_proveedor": {
+            #"connect": ["kj7xmcu8bgf666yllqi6vnvz"]
+        #}
+    #}
+#}
+
+#{
+    #"data": {
+        #"id_productos": {
+            #"connect": ["lb57nzwys13no818oz3rc1qo"]
+        #}
+    #}
+#}

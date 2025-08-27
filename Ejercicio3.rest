@@ -1,0 +1,175 @@
+GET http://localhost:1337/api/modelos/Informacion/versiones
+Authorization: bearer d66a4f1eb56a8183d285be925ea90f51f1987cc8da99ff7538aa5cc141a07c7b8f973fb4d9be664161fa58f5a6f5dc36c84ffa039d705d97484127b0003946d77a38a338f39c584d160f41e2cfbb58d24076886b0324d1d984058581f231a6b9b797cd3c3d7264ed8d7d9ebeda2209b4fce8bce3ac04f473d24d3ce201cf465a
+Content-Type: application/json
+
+{
+    "data": {
+        "nombre": "Marca100",
+        "paisOrigen": "Panama",
+        "id_modelos": {
+            "nombre": "Pepe"
+        }
+    }
+}
+
+# {
+#     "nombre_modelo" : "Ford F-150"
+# }
+
+#{
+    #"nombre_marca" : "Toyota"
+#}
+
+# {
+#     "data": {
+#         "nombre": "Modelo10",
+#         "Lanzamiento": "2025-05-30",
+#         "id_versions": {
+#             "nombre": "Version1"
+#         }
+#     }
+# }
+
+
+
+
+
+#Token
+#d66a4f1eb56a8183d285be925ea90f51f1987cc8da99ff7538aa5cc141a07c7b8f973fb4d9be664161fa58f5a6f5dc36c84ffa039d705d97484127b0003946d77a38a338f39c584d160f41e2cfbb58d24076886b0324d1d984058581f231a6b9b797cd3c3d7264ed8d7d9ebeda2209b4fce8bce3ac04f473d24d3ce201cf465a
+
+
+#MARCAS-----------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Toyota",
+        #"paisOrigen": "Japon"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Ford",
+        #"paisOrigen": "EE.UU"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Hyundai",
+        #"paisOrigen": "Corea del Sur"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Renault",
+        #"paisOrigen": "Francia"
+    #}
+#}
+
+
+#MODELOS------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Toyota Corolla",
+        #"Lanzamiento": "1937-01-01"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Ford F-150",
+        #"Lanzamiento": "1903-01-01"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Hyundai Elantra",
+        #"Lanzamiento": "1967-01-01"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Renault Clio",
+        #"Lanzamiento": "1899-01-01"
+    #}
+#}
+
+
+#VERSIONES-------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Corolla LE",
+        #"motor": "Motor 1.8L",
+        #"transmicion": "Automatica 8 Velocidades"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "F-150 XL",
+        #"motor": "Motor 3.0L V6 Diesel",
+        #"transmicion": "Automatica 10 Velocidades"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Elantra SE",
+        #"motor": "Motor 2.0L",
+        #"transmicion": "Automatica 8 Velocidades"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Clio Life",
+        #"motor": "Motor 1.0L",
+        #"transmicion": "Manual 5 Velocidades"
+    #}
+#}
+
+
+#ID MARCAS
+#nz60hql1w5nzl2qha2ydk1ui
+#svl3jt29saofeg5t2ndfsiu9
+#kdod2eebxupe75wq2d1kza0z
+#cwigieeo2vz44dminhe8axp5
+
+
+#ID MODELOS
+#by8w37257ngqiedvkgtrdsrd
+#dzgx1ogmef7k9niw6xo4rtx8
+#zszgwryc3exo09eqvrkcmjlq
+#wiphevk19lrgs6cb883o0q7r
+
+
+#ID VERSIONES
+#jxkfqgby9leud4qd1y0v4aqj
+#w47woqi00i8j3tvtjvh5r154
+#gco0yym9ek563aya2fa70grw
+#wht8cx9pssoso4a99qr8wuux
+
+
+#RELACIONES-------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"id_marcas": {
+            #"connect": ["cwigieeo2vz44dminhe8axp5"]
+        #}
+    #}
+#}
+
+#{
+    #"data": {
+        #"id_modelos": {
+            #"connect": ["wiphevk19lrgs6cb883o0q7r"]
+        #}
+    #}
+#}

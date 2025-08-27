@@ -1,0 +1,39 @@
+POST http://localhost:1337/api/facturas
+Authorization: bearer 8a2c2c0d8006211acda77c427052b9fcf5e7201908d1acdc1f2724421dfaff31ac2b43ce229708ebd90c47758d07770678a0acba1bc79f488f3567d001e3afd3246058cb0e5eb9cbe6eba1e733711c68d457954ebe6f195e640f7410e0d7c07d39b84442d7739600464d23b3ad6561c8a59c76c0e7ac309b9ad2db51c166ffcc
+Content-Type: application/json
+
+{
+  "data": {
+    "fechaEmision": "2025-08-27",
+    "cajero": "Ana Pineda",
+    "cliente": "Laura Beltran",
+    "vendedora": "Santiago Caicedo",
+    "detalle_facturas": [
+      { "producto": "Chaqueta", "cantidad": 100  }
+    ]
+  }
+}
+
+# POST http://localhost:1337/api/factura/productos-en-factura
+# {
+#     "idFactura": 4
+# }
+
+# POST http://localhost:1337/api/factura/facturas-por-cajero-dia
+# {
+#     "cajero" : "Ana Pineda",
+#     "fecha" : "2025-08-27"
+# }
+
+# POST http://localhost:1337/api/factura/historial-compras-cliente
+# {
+#     "cliente" : "Laura Beltran"
+# }
+
+# POST http://localhost:1337/api/factura/ventas-por-vendedora
+# {
+#   "vendedora": "Kevin Juyo",
+#   "desde": "2025-07-27",
+#   "hasta": "2025-07-27"
+# }
+

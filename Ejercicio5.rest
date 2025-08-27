@@ -1,0 +1,290 @@
+GET http://localhost:1337/api/facturas
+Authorization: bearer 43a87ba36a5eec4f9800d122b682be120209f415b140e4d130587bc315f8406f67c66833bb70c2ea103ee2eb6f3348d4dd7311477566df8b463750962ac20056039d7029a03f1d54e1203a602790dd08ebdb3b581fb731772c8d16d56f4cf5e596e27e09d8f65441231fe0165033ccf93241a3608b5cffb48f585a8d27828663
+Content-Type: application/json
+
+
+{
+  "data": {
+    "fechaEmision": "2025-07-04",
+    "cajero": "Pepe Linares",
+    "cliente": "Felipe Salamanca",
+    "vendedora": "Laura Beltran",
+    "detalle_facturas": [
+      { "producto": "Zapatos", "cantidad": 2 },
+      { "producto": "Medias", "cantidad": 10 }
+    ]
+  }
+}
+
+# {
+#     "nombre_cliente" : "Felipe"
+# }
+
+# {
+#     "nombre_cajero" : "Carlos",
+#     "fecha": "2025-06-26"
+# }
+
+
+#Token
+#43a87ba36a5eec4f9800d122b682be120209f415b140e4d130587bc315f8406f67c66833bb70c2ea103ee2eb6f3348d4dd7311477566df8b463750962ac20056039d7029a03f1d54e1203a602790dd08ebdb3b581fb731772c8d16d56f4cf5e596e27e09d8f65441231fe0165033ccf93241a3608b5cffb48f585a8d27828663
+
+
+#CAJEROS-------------------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Juan",
+        #"apellido": "Salazar",
+        #"turno": "Mañana"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Julian",
+        #"apellido": "Gomez",
+        #"turno": "Mañana"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Carlos",
+        #"apellido": "Plazas",
+        #"turno": "Mañana"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Luisa",
+        #"apellido": "Gualteros",
+        #"turno": "Mañana"
+    #}
+#}
+
+
+#VENDEDORES-----------------------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Laura",
+        #"apellido": "Beltran",
+        #"turno": "Completo"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Tatiana",
+        #"apellido": "Uñate",
+        #"turno": "Completo"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Luz",
+        #"apellido": "Herran",
+        #"turno": "Completo"
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Sandra",
+        #"apellido": "Gutierrez",
+        #"turno": "Completo"
+    #}
+#}
+
+
+#CLIENTE-------------------------------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Felipe",
+        #"apellido": "Salamanca",
+        #"direccion": "Cra 17#11-04",
+        #"correo": "felipe@gmail.com",
+        #"telefono": 3108731769
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Johan",
+        #"apellido": "Uñate",
+        #"direccion": "Cra 11-09",
+        #"correo": "johan@gmail.com",
+        #"telefono": 3108731769
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Maria",
+        #"apellido": "Guzman",
+        #"direccion": "Cra 14-12",
+        #"correo": "maria@gmail.com",
+        #"telefono": 3108731769
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Pablo",
+        #"apellido": "Castañeda",
+        #"direccion": "Cra 109-09",
+        #"correo": "pablo@gmail.com",
+        #"telefono": 3108731769
+    #}
+#}
+
+
+#PRODUCTOS-------------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"nombre": "Zapatos",
+        #"descripcion": "Zapatos talla 40",
+        #"precio": 80000.00,
+        #"cantidad": 20
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Camiseta",
+        #"descripcion": "Camiseta talla S",
+        #"precio": 30000.00,
+        #"cantidad": 15
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Pantalon",
+        #"descripcion": "Pantalon talla 36",
+        #"precio": 100000.00,
+        #"cantidad": 23
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Chaqueta",
+        #"descripcion": "Chaqueta talla M",
+        #"precio": 90000.00,
+        #"cantidad": 30
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Hoddie",
+        #"descripcion": "Hoodie talla M",
+        #"precio": 40000.00,
+        #"cantidad": 13
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Medias",
+        #"descripcion": "Medias Tobilleras X4",
+        #"precio": 10000.00,
+        #"cantidad": 50
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Pantaloneta",
+        #"descripcion": "Pantaloneta talla 34",
+        #"precio": 20000.00,
+        #"cantidad": 24
+    #}
+#}
+
+#{
+    #"data": {
+        #"nombre": "Boxer",
+        #"descripcion": "Boxer talla S X4",
+        #"precio": 20000.00,
+        #"cantidad": 29
+    #}
+#}
+
+
+#FACTURAS---------------------------------------------------------------------------------------------------
+
+#{
+    #"data": {
+        #"fechaEmision": "2025-03-22",
+        #"total": 90000.00
+    #}
+#}
+
+#{
+    #"data": {
+        #"fechaEmision": "2025-03-23",
+        #"total": 100000.00
+    #}
+#}
+
+#{
+    #"data": {
+        #"fechaEmision": "2025-03-24",
+        #"total": 80000.00
+    #}
+#}
+
+#{
+    #"data": {
+        #"fechaEmision": "2025-03-25",
+        #"total": 180000.00
+    #}
+#}
+
+
+#DETALLE_FACTURA--------------------------------------------------------------------------------------------
+
+#Camisetas
+#{
+    #"data": {
+        #"cantidad": 3,
+        #"precioUnitario": 30000.00,
+        #"subTotal": 90000.00
+    #}
+#}
+
+#Pantalon
+#{
+    #"data": {
+        #"cantidad": 1,
+        #"precioUnitario": 100000.00,
+        #"subTotal": 100000.00
+    #}
+#}
+
+#Boxers
+#{
+    #"data": {
+        #"cantidad": 2,
+        #"precioUnitario": 20000.00,
+        #"subTotal": 80000.00
+    #}
+#}
+
+#Chaquetas
+#{
+    #"data": {
+        #"cantidad": 2,
+        #"precioUnitario": 90000.00,
+        #"subTotal": 180000.00
+    #}
+#}
+
+

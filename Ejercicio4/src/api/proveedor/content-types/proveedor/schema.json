@@ -1,0 +1,42 @@
+{
+  "kind": "collectionType",
+  "collectionName": "proveedors",
+  "info": {
+    "singularName": "proveedor",
+    "pluralName": "proveedors",
+    "displayName": "proveedor"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "nombre": {
+      "type": "string",
+      "required": true
+    },
+    "direccion": {
+      "type": "string",
+      "required": true
+    },
+    "telefono": {
+      "type": "biginteger",
+      "required": true
+    },
+    "correo": {
+      "type": "email",
+      "required": true
+    },
+    "contacto": {
+      "type": "string",
+      "required": true
+    },
+    "id_productos": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::producto.producto",
+      "mappedBy": "id_proveedor",
+      "collection": "oneToMany",
+      "required": true
+    }
+  }
+}
